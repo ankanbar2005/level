@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form {
+    /* padding-top: 30px; */
+    padding: 0px 25px;
+    /* height: 500px; */
+    width: 320px;
+    background: rgb(208, 224, 240);
+    box-shadow: 0 0 10px rgb(0, 0, 0, .50);
+    padding-bottom: 15px;
+    border-radius: 10px;
+    /* border: 1px solid red; */
+}
+.form #main {
+    /* padding-bottom: 10px;
+    border-bottom: 1px solid black; */
+}
+.form #main .row .head {
+    height: 40%;
+}
+.form #main .row {
+    margin-top: 12px;
+    height: 70px;
+    /* border: 1px solid blue; */
+}
+.form #main .row .head span {
+    font-size: 20px;
+}
+.form #main .row .fill {
+    height: 57%;
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid teal; */
+}
+.form #main .row .fill input {
+    width: 45%;
+    border-radius: 9px;
+    border: none;
+    padding-left: 10px;
+    font-size: 15px;
+    outline: none;
+    box-shadow: inset 0 0 9px 4px rgb(196, 193, 193);
+}
+.form button {
+    height: 35px;
+    width: 80px;
+    font-size: 19px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(26, 159, 168);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+.form hr{
+    margin: 10px 0px 0px 0px;
+    height: 1px;
+    background: rgb(182, 178, 178);
+}
+
+/* ******************** */
+
+.form .main2{
+    /* height: 300px; */
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    /* border: 1px solid black; */
+}
+.form .main2 .sub_main2{
+    display: flex;
+     flex-wrap: wrap;
+     gap: 10px;
+     /* border: 1pt solid red; */
+}
+.form .main2 .task{
+    height: 40px;
+    width: auto;
+    font-size: 19px;
+    /* margin-top: 10px; */
+    border-radius: 10px;
+    border: none;
+    background: rgb(134, 212, 236);
+    color: rgb(26, 25, 25);
+    font-size: 18px;
+    /* font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    padding: 0px 8px;
+}
+.form .main2 .add_task{
+    margin: 3px 0px 0px 0px;
+    width: 80px;
+    font-size: 14px;
+    border-radius: 7px;
+    background-color: rgb(107, 226, 153);
+}

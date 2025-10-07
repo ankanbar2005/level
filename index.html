@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="form">
+        <div id="main">
+            <div class="row" id="roow">
+                <div class="head"><span>Member</span><br></div>
+                <div class="fill">
+                    <input type="text" placeholder="First Name">
+                    <input type="text" placeholder="Last Name">
+                </div>
+            </div>
+        </div>
+        <button onclick="row()">Add</button>
+        <hr>
+
+        <!-- ---------------------------- -->
+
+        <div class="main2">
+            <div class="sub_main2" id="sub">
+                <div class="task" id="ta">Management</span></div>
+            
+            <button id="bu" class="add_task" onclick="task()">Add task</button>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    function row() {
+        let a = document.createElement("div");
+        a.className = "row";
+        let b = document.getElementById("roow");
+        a.innerHTML = b.innerHTML;
+        document.getElementById("main").appendChild(a);
+    }
+    function task() {
+        let a = document.createElement("div");
+        a.className = "task";
+        let t=prompt("Enter your option");
+        a.innerText = t;
+        let c = document.getElementById("sub");
+        let b=document.getElementById("bu");
+        c.insertBefore(a,b);
+    }
+</script>
+
+</html>
